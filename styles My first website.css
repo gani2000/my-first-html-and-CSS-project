@@ -1,0 +1,8 @@
+p {color: blue;}
+h1 {background-color: aqua;}
+#OBG {background-color: aqua;}
+.image {background-color: black;}
+a[target="_blank"] {
+     text-decoration: none;
+    color: darkgreen;
+}
